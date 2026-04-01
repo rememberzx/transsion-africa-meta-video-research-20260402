@@ -1,0 +1,3214 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>传音（TECNO / Infinix / itel）非洲市场 Meta 视频素材拉片</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+    :root {
+      --bg:#F3F6FB;
+      --ink:#102134;
+      --muted:#5b6b81;
+      --line:#d9e2eb;
+      --brand:#0E6DFF;
+      --brand2:#0AB39C;
+      --card:#fff;
+      --shadow:0 18px 40px rgba(13,34,66,.08);
+    }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; color:var(--ink);
+      background:
+        radial-gradient(52rem 28rem at 100% -6%, color-mix(in srgb, var(--brand) 18%, transparent), transparent 60%),
+        radial-gradient(40rem 20rem at -6% 4%, color-mix(in srgb, var(--brand2) 22%, transparent), transparent 60%),
+        linear-gradient(180deg, #fcfefb 0%, var(--bg) 100%);
+      font-family:"Noto Sans SC", system-ui, sans-serif;
+    }
+    .wrap { max-width:1440px; margin:0 auto; padding:24px 18px 56px; }
+    .hero {
+      padding:28px; border:1px solid var(--line); border-radius:28px;
+      background:linear-gradient(135deg, #fff 0%, color-mix(in srgb, var(--brand) 10%, #fff) 60%, color-mix(in srgb, var(--brand2) 14%, #fff) 100%);
+      box-shadow:var(--shadow);
+    }
+    .eyebrow {
+      display:inline-flex; padding:7px 12px; border-radius:999px;
+      background:color-mix(in srgb, var(--brand) 12%, white);
+      color:color-mix(in srgb, var(--brand) 82%, black);
+      font-size:.78rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase;
+    }
+    h1 {
+      margin:14px 0 0; font-size:clamp(1.8rem, 3.2vw, 3rem); line-height:1.08; letter-spacing:-.03em;
+      font-family:"Space Grotesk","Noto Sans SC",sans-serif;
+    }
+    .sub { margin:12px 0 0; color:var(--muted); font-size:1.02rem; line-height:1.6; }
+    .hero-grid { display:grid; grid-template-columns:1.3fr .9fr; gap:16px; margin-top:22px; }
+    .panel {
+      padding:18px; border:1px solid var(--line); border-radius:22px; background:rgba(255,255,255,.88); box-shadow:var(--shadow);
+    }
+    .panel h2 { margin:0 0 10px; font-size:1rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .metric-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+    .metric { padding:14px; border:1px solid var(--line); border-radius:16px; background:#fff; }
+    .metric strong { display:block; font-size:1.25rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .metric span { color:var(--muted); font-size:.82rem; }
+    .btn {
+      text-decoration:none; border-radius:12px; padding:10px 14px; font-weight:700; font-size:.92rem;
+      background:var(--brand); color:#fff; border:1px solid color-mix(in srgb, var(--brand) 65%, black);
+    }
+    .btn.alt { background:#fff; color:#16385f; border-color:#c0d0e2; }
+    .app-grid { display:grid; grid-template-columns:420px 1fr; gap:18px; margin-top:18px; align-items:start; }
+    .sidebar, .main { min-width:0; }
+    .filters {
+      display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;
+    }
+    .filter-chip {
+      border:1px solid var(--line); background:#fff; color:#29415d; padding:7px 10px; border-radius:999px; font-size:.8rem; font-weight:700; cursor:pointer;
+    }
+    .filter-chip.is-active { background:color-mix(in srgb, var(--brand) 12%, white); border-color:color-mix(in srgb, var(--brand) 30%, var(--line)); }
+    .video-list { display:grid; gap:12px; margin-top:14px; }
+    .video-card {
+      width:100%; text-align:left; cursor:pointer; display:grid; grid-template-columns:126px 1fr; gap:14px;
+      padding:14px; border-radius:22px; border:1px solid var(--line); background:#fff; box-shadow:var(--shadow);
+      transition:transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .video-card:hover, .video-card.is-active { transform:translateY(-1px); border-color:color-mix(in srgb, var(--brand) 36%, var(--line)); box-shadow:0 18px 36px rgba(13,34,66,.11); }
+    .video-thumb {
+      min-height:170px; border-radius:18px; background-size:cover; background-position:center; background-color:#0f1822;
+    }
+    .video-top { display:flex; gap:10px; align-items:center; }
+    .video-index {
+      width:34px; height:34px; display:grid; place-items:center; border-radius:12px;
+      background:color-mix(in srgb, var(--brand) 12%, white); color:color-mix(in srgb, var(--brand) 84%, black); font-weight:800;
+    }
+    .video-top strong { display:block; font-size:1rem; }
+    .video-top small { color:var(--muted); }
+    .video-summary { margin:10px 0 0; color:#30465f; line-height:1.58; font-size:.92rem; }
+    .video-meta, .media-meta {
+      display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;
+    }
+    .video-meta span, .media-meta span {
+      padding:6px 10px; border-radius:999px; border:1px solid var(--line); background:#f6f9fc; color:#476079; font-size:.78rem; font-weight:600;
+    }
+    .detail-workspace {
+      display:none; padding:18px; border-radius:24px; border:1px solid var(--line); background:#fff; box-shadow:var(--shadow); position:sticky; top:18px;
+    }
+    .detail-workspace.is-active { display:block; }
+    .workspace-head { display:flex; justify-content:space-between; gap:16px; margin-bottom:14px; }
+    .workspace-kicker { color:var(--muted); font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.04em; }
+    .workspace-head h3 { margin:6px 0; font-size:1.5rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .workspace-head p { margin:0; color:#31485f; line-height:1.58; }
+    .workspace-badges { display:flex; gap:8px; flex-wrap:wrap; }
+    .badge {
+      display:inline-flex; padding:7px 10px; border-radius:999px; border:1px solid #c7d7ea; background:#f8fbff; color:#26415f; font-size:.78rem; font-weight:700;
+    }
+    .badge.alt { background:color-mix(in srgb, var(--brand2) 20%, white); }
+    .workspace-grid { display:grid; grid-template-columns:340px 1fr; gap:16px; }
+    .video-shell { border-radius:18px; overflow:hidden; background:#0d1620; }
+    video { display:block; width:100%; aspect-ratio:9/16; background:#0d1620; }
+    .video-shell-fallback { padding:12px; background:#f8fbff; }
+    .video-shell-fallback img { display:block; width:min(100%, 240px); height:auto; margin:0 auto; border-radius:14px; }
+    .video-fallback-note { margin-top:10px; color:#5b6b81; font-size:.84rem; line-height:1.5; }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+    .actions a {
+      text-decoration:none; border-radius:11px; border:1px solid #bfd0e5; padding:8px 11px; background:#f9fcff; color:#16385f; font-size:.82rem; font-weight:700;
+    }
+    .actions a:last-child { background:color-mix(in srgb, var(--brand2) 18%, white); }
+    .tab-bar { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+    .tab {
+      border:1px solid var(--line); background:#f6f9fc; color:#27405c; padding:9px 12px; border-radius:12px; font-weight:700; cursor:pointer;
+    }
+    .tab.is-active { background:color-mix(in srgb, var(--brand) 12%, white); border-color:color-mix(in srgb, var(--brand) 30%, var(--line)); color:color-mix(in srgb, var(--brand) 84%, black); }
+    .tab-panel { display:none; }
+    .tab-panel.is-active { display:block; }
+    .spotlight {
+      padding:16px; border-radius:18px; border:1px solid color-mix(in srgb, var(--brand) 22%, var(--line)); background:linear-gradient(180deg, color-mix(in srgb, var(--brand) 10%, white) 0%, white 100%);
+    }
+    .spotlight-label { display:inline-block; font-size:.76rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:color-mix(in srgb, var(--brand) 84%, black); }
+    .spotlight p { margin:8px 0 0; line-height:1.65; }
+    .detail-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px; margin-top:12px; }
+    .detail-card { padding:14px; border-radius:16px; border:1px solid var(--line); background:#fff; }
+    .detail-card h4 { margin:0 0 8px; font-size:.94rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .detail-card p, .detail-card ul { margin:0; line-height:1.6; color:#2d4258; font-size:.88rem; }
+    .detail-wide { margin-top:12px; }
+    .mini-list { padding-left:18px; }
+    .empty { color:var(--muted); }
+    .action-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+    .action-card { padding:14px; border-radius:16px; border:1px solid var(--line); background:#fbfdff; }
+    .action-label { display:block; font-size:.74rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:#4f647c; }
+    .action-card p { margin:8px 0 0; line-height:1.58; font-size:.9rem; white-space:pre-line; }
+    .brief-block { display:grid; gap:10px; margin-top:8px; }
+    .brief-section { padding:10px 12px; border:1px solid var(--line); border-radius:12px; background:#fff; }
+    .brief-section h5 { margin:0 0 6px; font-size:.82rem; font-family:"Space Grotesk","Noto Sans SC",sans-serif; }
+    .brief-section p, .brief-section ul { margin:0; color:#2d4258; line-height:1.55; font-size:.88rem; }
+    .steal { background:#fff8ef; border-color:#f0dcc0; }
+    .avoid { background:#fff4f4; border-color:#efd1d1; }
+    .recipe { background:#f3f8ff; border-color:#d8e5f8; }
+    .test { background:#f2fbf7; border-color:#d0e7da; }
+    .keyframe-strip { margin-top:10px; overflow:auto; border:1px solid var(--line); border-radius:14px; background:#fff; }
+    .keyframe-strip img { display:block; width:min(100%, 420px); min-width:0; height:auto; margin:0 auto; }
+    .transcript-full {
+      margin:0; white-space:pre-wrap; word-break:break-word; font:.84rem/1.65 ui-monospace, SFMono-Regular, Menlo, monospace;
+      background:#f8fbff; border:1px solid var(--line); border-radius:12px; padding:12px;
+    }
+    .table-wrap { overflow:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.82rem; }
+    th, td { text-align:left; vertical-align:top; padding:8px 7px; border-top:1px solid #dde6f1; }
+    th { color:#50657e; font-size:.73rem; text-transform:uppercase; letter-spacing:.04em; }
+    @media (max-width: 1180px) {
+      .app-grid { grid-template-columns:1fr; }
+      .detail-workspace { position:static; }
+    }
+    @media (max-width: 860px) {
+      .hero-grid, .metric-grid, .workspace-grid, .detail-grid, .action-grid { grid-template-columns:1fr; }
+      .video-card { grid-template-columns:1fr; }
+      video { aspect-ratio:16/9; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="eyebrow">Meta Creative Teardown</span>
+      <h1>传音（TECNO / Infinix / itel）非洲市场 Meta 视频素材拉片</h1>
+      <p class="sub">20条样本逐条拉片（2026-04-01）</p>
+      <div class="hero-grid">
+        <section class="panel">
+          <h2>执行摘要</h2>
+          <div class="metric-grid">
+            <div class="metric"><strong>20</strong><span>精选样本</span></div>
+            <div class="metric"><strong>100%</strong><span>均为 active 视频</span></div>
+            <div class="metric"><strong>2026-04-01</strong><span>分析日期</span></div>
+          </div>
+        </section>
+        <section class="panel">
+          <h2>建议优先动作</h2>
+          <ul><li><strong>TECNO Mobile</strong>：测试“折扣数字前置”vs“先展示新机能力再给折扣”的CTR差异。</li><li><strong>TECNO Mobile</strong>：测试“挑战口播开场”vs“直接下水开场”的3秒播放率。</li><li><strong>TECNO Mobile</strong>：测试“月供数字”vs“总优惠数字”哪个触发更高点击。</li><li><strong>TECNO Mobile</strong>：测试24秒版对比38秒版的CPM与CPC变化。</li></ul>
+        </section>
+      </div>
+    </section>
+
+    <div class="app-grid">
+      <aside class="sidebar">
+        <section class="panel">
+          <h2>跨视频共性</h2>
+          <ul><li>传音在非洲的主线是“硬功能证据 + 本地促销闭环”，而不是纯品牌曝光。</li><li>前3秒高频使用实验型画面或社交场景钩子，快速告诉用户“这台机子能解决什么”。</li><li>中段通过本地语境/KOL语气降低广告感，尾段用价格、分期、赠品、置换强化下单动机。</li><li>素材层面存在大量模板复用（同一主视频多ID投放），说明其在做规模化A/B与版位扩量。</li><li>itel偏耐用性价比，Infinix偏年轻潮流与情绪表达，TECNO偏影像与防水等可视化能力演示。</li></ul>
+        </section>
+        <section class="panel" style="margin-top:18px;">
+          <h2>参考列表</h2>
+          <p class="sub" style="margin-top:6px;">先在这里选“值得研究的样本”，再到右侧看为什么能打、怎么拍、怎么复刻。</p>
+          <div class="filters">
+            <button class="filter-chip is-active" type="button" data-filter="all">全部</button>
+            <button class="filter-chip" type="button" data-filter="高优先级">高优先级</button>
+            <button class="filter-chip" type="button" data-filter="适合冷启动拉停滑">冷启动</button>
+            <button class="filter-chip" type="button" data-filter="适合 warm traffic 降疑虑">降疑虑</button>
+          </div>
+          <div class="video-list">
+            
+            <button class="video-card is-active" type="button"
+              data-target="sample-1867214953955031"
+              data-priority="优先参考"
+              data-hook="置换利益钩子"
+              data-fit="转化向">
+              <div class="video-thumb" style="background-image:url('assets/1867214953955031/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">01</span>
+                  <div>
+                    <strong>TECNO Mobile</strong>
+                    <small>置换利益钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">开头直接抛“旧机换新机最高50%优惠”，用强利益替代讲故事，适合中低客单快转化。</p>
+                <div class="video-meta">
+                  <span>优先参考</span>
+                  <span>转化向</span>
+                  <span>38s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1729016901414687"
+              data-priority="优先参考"
+              data-hook="防水挑战钩子"
+              data-fit="功能证明">
+              <div class="video-thumb" style="background-image:url('assets/1729016901414687/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">02</span>
+                  <div>
+                    <strong>TECNO Mobile</strong>
+                    <small>防水挑战钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">用“你敢不敢试”挑战式开场，把IP防水能力做成可传播的社媒挑战。</p>
+                <div class="video-meta">
+                  <span>优先参考</span>
+                  <span>功能证明</span>
+                  <span>90s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1626767645041324"
+              data-priority="重点参考"
+              data-hook="分期金融钩子"
+              data-fit="价格敏感人群">
+              <div class="video-thumb" style="background-image:url('assets/1626767645041324/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">03</span>
+                  <div>
+                    <strong>TECNO Mobile</strong>
+                    <small>分期金融钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">把“首付+分期+利息补贴”前置，切入现金流紧张用户。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>价格敏感人群</span>
+                  <span>30s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1609484096829594"
+              data-priority="重点参考"
+              data-hook="快节奏置换钩子"
+              data-fit="短视频投放">
+              <div class="video-thumb" style="background-image:url('assets/1609484096829594/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">04</span>
+                  <div>
+                    <strong>TECNO Mobile</strong>
+                    <small>快节奏置换钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">24秒短素材，适合信息流快节奏扫量，主打“你也能换得起”。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>短视频投放</span>
+                  <span>24s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-2468011353683210"
+              data-priority="优先参考"
+              data-hook="IP等级硬证据"
+              data-fit="功能型购买者">
+              <div class="video-thumb" style="background-image:url('assets/2468011353683210/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">05</span>
+                  <div>
+                    <strong>TECNO Mobile</strong>
+                    <small>IP等级硬证据</small>
+                  </div>
+                </div>
+                <p class="video-summary">把IP68/IP69/IP69K从参数变成“敢下水”的体验证明，适合做高信任素材。</p>
+                <div class="video-meta">
+                  <span>优先参考</span>
+                  <span>功能型购买者</span>
+                  <span>90s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-922276577341701"
+              data-priority="重点参考"
+              data-hook="挑战UGC钩子"
+              data-fit="互动传播">
+              <div class="video-thumb" style="background-image:url('assets/922276577341701/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">06</span>
+                  <div>
+                    <strong>TECNO Mobile</strong>
+                    <small>挑战UGC钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">同主题多ID扩量，说明该挑战素材在投放端表现可复制。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>互动传播</span>
+                  <span>90s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1271344631795068"
+              data-priority="优先参考"
+              data-hook="潮流身份钩子"
+              data-fit="年轻受众">
+              <div class="video-thumb" style="background-image:url('assets/1271344631795068/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">07</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>潮流身份钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">将配置参数和“有型生活方式”绑定，避免参数广告过硬。</p>
+                <div class="video-meta">
+                  <span>优先参考</span>
+                  <span>年轻受众</span>
+                  <span>58s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-3090500497802989"
+              data-priority="优先参考"
+              data-hook="emoji互动钩子"
+              data-fit="短促销">
+              <div class="video-thumb" style="background-image:url('assets/3090500497802989/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">08</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>emoji互动钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">用“Find My Emoji”这种轻互动概念包装预售，促销不显硬。</p>
+                <div class="video-meta">
+                  <span>优先参考</span>
+                  <span>短促销</span>
+                  <span>26s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-936610235741476"
+              data-priority="重点参考"
+              data-hook="办公室剧情钩子"
+              data-fit="社交场景">
+              <div class="video-thumb" style="background-image:url('assets/936610235741476/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">09</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>办公室剧情钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">办公室crush场景将手机功能融入人际互动，降低“硬广感”。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>社交场景</span>
+                  <span>29s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1343495774505491"
+              data-priority="重点参考"
+              data-hook="功能+礼包双钩子"
+              data-fit="转化向">
+              <div class="video-thumb" style="background-image:url('assets/1343495774505491/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">10</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>功能+礼包双钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">先讲Active Matrix差异化，再上礼包组合，兼顾兴趣与成交。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>转化向</span>
+                  <span>53s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-2345507192542757"
+              data-priority="重点参考"
+              data-hook="酷感拥有钩子"
+              data-fit="种草向">
+              <div class="video-thumb" style="background-image:url('assets/2345507192542757/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">11</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>酷感拥有钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">“拥有最酷手机”的表达更偏种草，适合上层漏斗。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>种草向</span>
+                  <span>48s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-2781028458913136"
+              data-priority="扩展参考"
+              data-hook="长剧情Vlog钩子"
+              data-fit="内容型种草">
+              <div class="video-thumb" style="background-image:url('assets/2781028458913136/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">12</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>长剧情Vlog钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">长视频Vlog把手机融入做饭全过程，强化“陪伴式产品价值”。</p>
+                <div class="video-meta">
+                  <span>扩展参考</span>
+                  <span>内容型种草</span>
+                  <span>150s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1054962851030751"
+              data-priority="重点参考"
+              data-hook="下班场景钩子"
+              data-fit="都市年轻人">
+              <div class="video-thumb" style="background-image:url('assets/1054962851030751/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">13</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>下班场景钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">“After Work Vibes”语境把机型嵌入日常放松场景，提升亲和。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>都市年轻人</span>
+                  <span>57s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-959716683268254"
+              data-priority="扩展参考"
+              data-hook="成长故事钩子"
+              data-fit="KOL叙事">
+              <div class="video-thumb" style="background-image:url('assets/959716683268254/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">14</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>成长故事钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">围绕“紧张时刻仍可掌控”的个人故事，构建产品陪伴感。</p>
+                <div class="video-meta">
+                  <span>扩展参考</span>
+                  <span>KOL叙事</span>
+                  <span>104s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1258423073160085"
+              data-priority="重点参考"
+              data-hook="情绪表达钩子"
+              data-fit="社媒传播">
+              <div class="video-thumb" style="background-image:url('assets/1258423073160085/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">15</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>情绪表达钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">“手机表达情绪”概念强化Active Matrix的社交符号属性。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>社媒传播</span>
+                  <span>63s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1631216128205369"
+              data-priority="重点参考"
+              data-hook="音乐节奏钩子"
+              data-fit="兴趣受众">
+              <div class="video-thumb" style="background-image:url('assets/1631216128205369/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">16</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>音乐节奏钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">音乐节奏和灯效绑定，构建“看得见的节奏感”体验。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>兴趣受众</span>
+                  <span>46s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-1608958666889198"
+              data-priority="重点参考"
+              data-hook="人格标签钩子"
+              data-fit="种草向">
+              <div class="video-thumb" style="background-image:url('assets/1608958666889198/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">17</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>人格标签钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">“你的手机代表你”切入个人表达，降低参数审美疲劳。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>种草向</span>
+                  <span>61s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-2308026266387545"
+              data-priority="扩展参考"
+              data-hook="颜色审美钩子"
+              data-fit="短促销">
+              <div class="video-thumb" style="background-image:url('assets/2308026266387545/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">18</span>
+                  <div>
+                    <strong>Infinix Mobile</strong>
+                    <small>颜色审美钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">以“Solar Orange”配色作为记忆点，快速拉高新品识别。</p>
+                <div class="video-meta">
+                  <span>扩展参考</span>
+                  <span>短促销</span>
+                  <span>27s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-971171498916400"
+              data-priority="优先参考"
+              data-hook="耐用实测钩子"
+              data-fit="务实购买者">
+              <div class="video-thumb" style="background-image:url('assets/971171498916400/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">19</span>
+                  <div>
+                    <strong>itel</strong>
+                    <small>耐用实测钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">砖头跌落+泼溅测试是典型“低价机信任建立”打法。</p>
+                <div class="video-meta">
+                  <span>优先参考</span>
+                  <span>务实购买者</span>
+                  <span>31s</span>
+                </div>
+              </div>
+            </button>
+            
+            <button class="video-card" type="button"
+              data-target="sample-948309080908817"
+              data-priority="重点参考"
+              data-hook="多场景审美钩子"
+              data-fit="电商转化">
+              <div class="video-thumb" style="background-image:url('assets/948309080908817/page_ad_1.jpg')"></div>
+              <div class="video-info">
+                <div class="video-top">
+                  <span class="video-index">20</span>
+                  <div>
+                    <strong>itel</strong>
+                    <small>多场景审美钩子</small>
+                  </div>
+                </div>
+                <p class="video-summary">通过“一个手机适配所有穿搭场景”强化高颜值+低负担心智。</p>
+                <div class="video-meta">
+                  <span>重点参考</span>
+                  <span>电商转化</span>
+                  <span>26s</span>
+                </div>
+              </div>
+            </button>
+            
+          </div>
+        </section>
+      </aside>
+
+      <section class="main">
+        
+            <section class="detail-workspace is-active" id="sample-1867214953955031">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>TECNO Mobile</h3>
+                  <p>开头直接抛“旧机换新机最高50%优惠”，用强利益替代讲故事，适合中低客单快转化。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">优先参考</span>
+                  <span class="badge alt">转化向</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1867214953955031/page_ad_1.jpg" src="assets/1867214953955031/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 38s</span>
+                    <span>存活 4 天</span>
+                    <span>Hook 置换利益钩子</span>
+                    <span>CTA Learn more</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1867214953955031" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1867214953955031/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://back.lifeis9s.com/" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>开头直接抛“旧机换新机最高50%优惠”，用强利益替代讲故事，适合中低客单快转化。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>基于广告文案与画面推断（未做ASR全量转写）</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>对价格敏感人群有效，决策链路短，且“换机”天然降低买新机心理门槛。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>0-3秒先给折扣力度和换机动作，钩子是“省钱+升级”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>利益钩子 -&gt; 换机动作解释 -&gt; 新机收益点 -&gt; 行动入口</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>价格锚定</li><li>损失厌恶（旧机不值钱）</li><li>即时行动引导</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>最高50%折扣 + 旧机置换 + 门店/链接双入口</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-8s</td><td>weak</td><td></td><td>核心信息为旧机置换可享折扣</td><td></td></tr><tr><td>8-20s</td><td>weak</td><td></td><td>引导用户按流程完成换机</td><td></td></tr><tr><td>20-38s</td><td>weak</td><td></td><td>重复优惠力度并给出行动入口</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>Hook</td><td>置换优惠文案强曝光</td><td>利益点口播/字幕</td><td>抓停</td></tr><tr><td>3-10s</td><td>Mechanism</td><td>旧机到店置换流程</td><td>流程解释</td><td>降理解成本</td></tr><tr><td>10-22s</td><td>Value</td><td>新机镜头与升级卖点</td><td>升级收益</td><td>建立购买理由</td></tr><tr><td>22-32s</td><td>Offer</td><td>折扣与门店信息强化</td><td>再次强调优惠</td><td>促决策</td></tr><tr><td>32-38s</td><td>CTA</td><td>链接/门店收口</td><td>立即行动</td><td>导流</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>前10秒留存高，若中段缺少新机性能展示，15秒后可能出现流失。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把优惠规则做成一句话可复述（谁、怎么换、能省多少）。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>只讲折扣不讲升级收益，容易被当作清库存广告。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>15-25秒竖版；开场1秒价格钩子，3-8秒演示旧机置换流程，8-15秒展示新机关键升级，末尾给门店+落地页双CTA。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“折扣数字前置”vs“先展示新机能力再给折扣”的CTR差异。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1729016901414687">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>TECNO Mobile</h3>
+                  <p>用“你敢不敢试”挑战式开场，把IP防水能力做成可传播的社媒挑战。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">优先参考</span>
+                  <span class="badge alt">功能证明</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1729016901414687/page_ad_1.jpg" src="assets/1729016901414687/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 90s</span>
+                    <span>存活 1 天</span>
+                    <span>Hook 防水挑战钩子</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1729016901414687" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1729016901414687/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://gh-store.tecno.com/h5/pagesub/product/detail?pid=14430&amp;utm_source=online&amp;utm_medium=Meta" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>用“你敢不敢试”挑战式开场，把IP防水能力做成可传播的社媒挑战。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>主要基于视觉证据（防水实测）</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>“真实性”比文案更有说服力，防水场景在高温多雨市场具备高相关性。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>前3秒直接让用户看到与水相关的高风险画面，触发好奇与怀疑。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>挑战发起 -&gt; 实测过程 -&gt; 结果展示 -&gt; 商品入口</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>可验证证据</li><li>挑战参与感</li><li>社交传播动机</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>功能证据主导 + 产品链接收口</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <p>No spoken audio</p>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>Hook</td><td>防水挑战问题抛出</td><td>挑战语气</td><td>抓停</td></tr><tr><td>3-20s</td><td>Demo</td><td>水下/泼水拍摄</td><td>旁白或字幕</td><td>建立可信度</td></tr><tr><td>20-45s</td><td>Proof</td><td>画面稳定与功能可用</td><td>强调Aqua Mode</td><td>消除疑虑</td></tr><tr><td>45-75s</td><td>Expansion</td><td>更多场景复证</td><td>补充使用场景</td><td>扩大适用面</td></tr><tr><td>75-90s</td><td>CTA</td><td>机型与购买入口</td><td>引导购买</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>若实测过程节奏拖沓，20秒后留存下降；需要多次结果反馈点。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把抽象参数（IP等级）转成一眼能懂的实测动作。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>只秀参数不做真实场景演示。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>30-45秒挑战型脚本：开场质疑句+高风险画面，连续3个不同水场景，结尾给产品链接与价格点。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“挑战口播开场”vs“直接下水开场”的3秒播放率。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1626767645041324">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>TECNO Mobile</h3>
+                  <p>把“首付+分期+利息补贴”前置，切入现金流紧张用户。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">价格敏感人群</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1626767645041324/page_ad_1.jpg" src="assets/1626767645041324/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 30s</span>
+                    <span>存活 1 天</span>
+                    <span>Hook 分期金融钩子</span>
+                    <span>CTA </span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1626767645041324" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1626767645041324/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>把“首付+分期+利息补贴”前置，切入现金流紧张用户。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>基于文案与促销信息推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>在预算有限市场，支付方式本身就是核心卖点。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>前段直接给到可负担门槛，降低“买不起”预期。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>低门槛声明 -&gt; 分期规则 -&gt; 型号利益 -&gt; 行动提示</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>支付门槛降低</li><li>总成本重构</li><li>即时可得感</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>低首付 + 3个月分期 + 利息补贴</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-10s</td><td>weak</td><td></td><td>强调入手门槛低和分期方案</td><td></td></tr><tr><td>10-30s</td><td>weak</td><td></td><td>补充机型与行动指令</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-4s</td><td>Hook</td><td>价格与分期数字</td><td>可负担提示</td><td>降低门槛</td></tr><tr><td>4-12s</td><td>Rule</td><td>分期规则说明</td><td>补贴说明</td><td>消除疑惑</td></tr><tr><td>12-22s</td><td>Product</td><td>机型功能展示</td><td>升级点</td><td>证明价值</td></tr><tr><td>22-30s</td><td>CTA</td><td>购买入口</td><td>立即下单</td><td>收口</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>规则表达复杂会拉低中段留存，应图形化呈现。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把复杂金融条件拆成3个简短数字点。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>分期说明过长且缺少示例。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>20-30秒：前5秒价格门槛，5-15秒分期规则动画，15秒后补功能与CTA。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“月供数字”vs“总优惠数字”哪个触发更高点击。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1609484096829594">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>TECNO Mobile</h3>
+                  <p>24秒短素材，适合信息流快节奏扫量，主打“你也能换得起”。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">短视频投放</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1609484096829594/page_ad_1.jpg" src="assets/1609484096829594/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 24s</span>
+                    <span>存活 1 天</span>
+                    <span>Hook 快节奏置换钩子</span>
+                    <span>CTA Learn more</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1609484096829594" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1609484096829594/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://back.lifeis9s.com/" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>24秒短素材，适合信息流快节奏扫量，主打“你也能换得起”。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案与画面节奏推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>短素材更适合冷流量试探，在低注意力环境里更容易跑出基础点击。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>短时长内第一屏直接给置换利益，减少跳失。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>优惠声明 -&gt; 门店信息 -&gt; 行动链接</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>高密度信息</li><li>短决策链</li><li>重复强化</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>置换折扣 + 指定门店 + 在线入口</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-24s</td><td>weak</td><td></td><td>全程围绕置换折扣与行动入口</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-2s</td><td>Hook</td><td>优惠数字</td><td>低门槛句</td><td>抓停</td></tr><tr><td>2-10s</td><td>Offer</td><td>换机动作</td><td>置换逻辑</td><td>讲清利益</td></tr><tr><td>10-18s</td><td>Access</td><td>门店/入口信息</td><td>到店或点击</td><td>降低行动成本</td></tr><tr><td>18-24s</td><td>CTA</td><td>品牌+链接</td><td>立即行动</td><td>收口</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>信息过密可能影响理解，需字幕排版优化。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>将长版脚本拆成24秒极简转化版。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>塞太多功能点导致主信息不突出。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>9:16短素材；前2秒利益点，接门店+链接；结尾重复一次优惠。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试24秒版对比38秒版的CPM与CPC变化。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-2468011353683210">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>TECNO Mobile</h3>
+                  <p>把IP68/IP69/IP69K从参数变成“敢下水”的体验证明，适合做高信任素材。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">优先参考</span>
+                  <span class="badge alt">功能型购买者</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/2468011353683210/page_ad_1.jpg" src="assets/2468011353683210/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 90s</span>
+                    <span>存活 1 天</span>
+                    <span>Hook IP等级硬证据</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=2468011353683210" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/2468011353683210/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://gh-store.tecno.com/h5/pagesub/product/detail?pid=14430&amp;utm_source=online&amp;utm_medium=Meta" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>把IP68/IP69/IP69K从参数变成“敢下水”的体验证明，适合做高信任素材。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>以视觉演示为主</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>功能型素材让用户更愿意相信产品“值这个价”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>起手即“能不能下水用”的冲突问题，天然抓眼。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>问题抛出 -&gt; 场景演示 -&gt; 规格背书 -&gt; 购买转化</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>参数具象化</li><li>反常识冲突</li><li>真实场景证据</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>功能证明先行，购买按钮后置</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <p>No spoken audio</p>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-4s</td><td>Hook</td><td>IP等级+下水场景</td><td>挑战句</td><td>抓停</td></tr><tr><td>4-25s</td><td>Demo1</td><td>水下操作演示</td><td>功能说明</td><td>建立信任</td></tr><tr><td>25-50s</td><td>Demo2</td><td>复杂水场景复证</td><td>参数补充</td><td>增强说服</td></tr><tr><td>50-75s</td><td>Proof</td><td>设备完好与画面表现</td><td>结果确认</td><td>消疑</td></tr><tr><td>75-90s</td><td>CTA</td><td>产品与购买入口</td><td>导购</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>中后段若重复同类镜头会降速，建议穿插人物反应镜头。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>每个参数都用一个可复制实验镜头表达。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>只贴参数图不拍实测。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>45-90秒功能长版：3种水场景+1组对照镜头+1段近景细节。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“参数先出”vs“先出实验再出参数”的转化差异。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-922276577341701">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>TECNO Mobile</h3>
+                  <p>同主题多ID扩量，说明该挑战素材在投放端表现可复制。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">互动传播</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/922276577341701/page_ad_1.jpg" src="assets/922276577341701/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 90s</span>
+                    <span>存活 1 天</span>
+                    <span>Hook 挑战UGC钩子</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=922276577341701" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/922276577341701/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://gh-store.tecno.com/h5/pagesub/product/detail?pid=14430&amp;utm_source=online&amp;utm_medium=Meta" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>同主题多ID扩量，说明该挑战素材在投放端表现可复制。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>视觉挑战型内容推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>社交互动内容更容易带来低成本互动与二次传播。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>“你也来试试”是强参与号召，适合评论互动。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>挑战邀请 -&gt; 演示样例 -&gt; 功能背书 -&gt; CTA</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>用户参与感</li><li>社交证明</li><li>重复曝光</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>互动挑战 + 产品链接</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <p>No spoken audio</p>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>Hook</td><td>挑战语句+演示开场</td><td>邀请互动</td><td>抓停</td></tr><tr><td>3-25s</td><td>Demo</td><td>示范动作</td><td>说明玩法</td><td>可复制</td></tr><tr><td>25-55s</td><td>Proof</td><td>产品稳定表现</td><td>补充卖点</td><td>建立信任</td></tr><tr><td>55-80s</td><td>Social</td><td>互动引导字幕</td><td>号召发布</td><td>放大传播</td></tr><tr><td>80-90s</td><td>CTA</td><td>商品入口</td><td>行动指令</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>挑战内容若无新意，复投时衰减较快。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把产品卖点改写成可参与挑战。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>挑战门槛太高导致参与率低。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>主视频+3条挑战二创变体，统一话题标签与挑战动作。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“挑战文案带奖励”vs“无奖励”互动率差异。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1271344631795068">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>将配置参数和“有型生活方式”绑定，避免参数广告过硬。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">优先参考</span>
+                  <span class="badge alt">年轻受众</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1271344631795068/page_ad_1.jpg" src="assets/1271344631795068/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 58s</span>
+                    <span>存活 6 天</span>
+                    <span>Hook 潮流身份钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1271344631795068" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1271344631795068/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>将配置参数和“有型生活方式”绑定，避免参数广告过硬。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案+画面结构推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>年轻用户先买“感觉”，再确认参数，叙事顺序更顺滑。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>开头用潮流表达+本地口语，先建立“这是给我这种人用的”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>身份感开场 -&gt; 核心配置 -&gt; 价格权益 -&gt; CTA</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>身份认同</li><li>参数背书</li><li>礼包诱因</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>机型配置 + 固定售价 + 赠品/分期</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-18s</td><td>weak</td><td></td><td>强调机型定位与核心配置</td><td></td></tr><tr><td>18-58s</td><td>weak</td><td></td><td>补充权益并引导下单</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-5s</td><td>Hook</td><td>潮流动作+机身特写</td><td>本地语感文案</td><td>身份匹配</td></tr><tr><td>5-18s</td><td>Spec</td><td>芯片/相机/充电点位</td><td>参数快读</td><td>建价值</td></tr><tr><td>18-35s</td><td>Lifestyle</td><td>社交/出街场景</td><td>情绪强化</td><td>放大欲望</td></tr><tr><td>35-50s</td><td>Offer</td><td>价格+赠品+分期</td><td>优惠说明</td><td>促决策</td></tr><tr><td>50-58s</td><td>CTA</td><td>链接引导</td><td>下单</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>若参数段过长，会打断情绪流。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>先情绪后参数的顺序设计。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>一上来堆参数清单。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>45-60秒；前8秒潮流场景，8-25秒参数快切，25秒后权益与链接收口。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“情绪先行”vs“参数先行”对完播与下单点击影响。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-3090500497802989">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>用“Find My Emoji”这种轻互动概念包装预售，促销不显硬。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">优先参考</span>
+                  <span class="badge alt">短促销</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/3090500497802989/page_ad_1.jpg" src="assets/3090500497802989/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 26s</span>
+                    <span>存活 8 天</span>
+                    <span>Hook emoji互动钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=3090500497802989" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/3090500497802989/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>用“Find My Emoji”这种轻互动概念包装预售，促销不显硬。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>以文案与活动信息为主</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>礼包多、结构清晰，且互动概念让促销内容更可看。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>前3秒用趣味问题切入，降低“广告防御”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>趣味互动 -&gt; 预售权益清单 -&gt; 限时提醒 -&gt; 下单</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>游戏化互动</li><li>礼包堆叠</li><li>时限压力</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>定金预售 + 6重礼包 + 时间窗口</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-26s</td><td>weak</td><td></td><td>互动概念承载预售信息和礼包权益</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>Hook</td><td>emoji互动开场</td><td>趣味提问</td><td>抓停</td></tr><tr><td>3-12s</td><td>Offer</td><td>预售权益卡片</td><td>礼包点名</td><td>建立价值</td></tr><tr><td>12-20s</td><td>Urgency</td><td>日期与限时</td><td>截止提醒</td><td>催决策</td></tr><tr><td>20-26s</td><td>CTA</td><td>链接</td><td>预售下单</td><td>收口</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>权益太多时需层级排版，不然信息负担过高。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把“预售”做成轻玩法而非纯价格喊话。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>礼包堆砌但无主次。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>20-30秒；1个互动主概念+3个核心权益+截止日期。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试3项权益精简版是否提升完播率。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-936610235741476">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>办公室crush场景将手机功能融入人际互动，降低“硬广感”。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">社交场景</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/936610235741476/page_ad_1.jpg" src="assets/936610235741476/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 29s</span>
+                    <span>存活 7 天</span>
+                    <span>Hook 办公室剧情钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=936610235741476" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/936610235741476/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>办公室crush场景将手机功能融入人际互动，降低“硬广感”。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案剧情化推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>相比纯功能素材，剧情更易激发评论与分享。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>社交尴尬场景天然吸睛，容易触发代入。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>剧情冲突 -&gt; 功能展示 -&gt; 预售权益 -&gt; CTA</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>情景代入</li><li>轻喜剧</li><li>促销叠加</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>剧情卖点 + 权益清单</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-29s</td><td>weak</td><td></td><td>剧情与功能结合，尾段落到预售权益</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-4s</td><td>Hook</td><td>办公室社交场景</td><td>情绪句</td><td>抓停</td></tr><tr><td>4-13s</td><td>Story</td><td>人物互动</td><td>剧情推进</td><td>代入</td></tr><tr><td>13-21s</td><td>Feature</td><td>功能触发镜头</td><td>卖点说明</td><td>价值解释</td></tr><tr><td>21-29s</td><td>Offer+CTA</td><td>权益与链接</td><td>下单引导</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>剧情转权益时衔接生硬会损失中段留存。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>用生活冲突承载功能亮点。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>剧情过长，卖点出现太晚。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>30秒：前10秒剧情冲突，中段功能亮点，末段权益+CTA。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“剧情先行”版本是否提升评论率。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1343495774505491">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>先讲Active Matrix差异化，再上礼包组合，兼顾兴趣与成交。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">转化向</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1343495774505491/page_ad_1.jpg" src="assets/1343495774505491/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 53s</span>
+                    <span>存活 7 天</span>
+                    <span>Hook 功能+礼包双钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1343495774505491" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1343495774505491/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>先讲Active Matrix差异化，再上礼包组合，兼顾兴趣与成交。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案与镜头节奏推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>先建立“与别家不同”，再给优惠，避免被比价打穿。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>功能差异点比普通参数更有记忆点。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>差异点开场 -&gt; 功能延展 -&gt; 权益封单</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>差异化命名</li><li>赠品放大</li><li>价格锚定</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>机型卖点 + 赠表 + 置换券 + 分期优惠</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-20s</td><td>weak</td><td></td><td>强调Active Matrix与核心配置</td><td></td></tr><tr><td>20-53s</td><td>weak</td><td></td><td>落到价格权益与购买引导</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-4s</td><td>Hook</td><td>Active Matrix亮点</td><td>差异化句</td><td>抓停</td></tr><tr><td>4-20s</td><td>Feature</td><td>功能演示</td><td>性能解释</td><td>建立偏好</td></tr><tr><td>20-35s</td><td>Product</td><td>机身与场景</td><td>价值补充</td><td>增强欲望</td></tr><tr><td>35-47s</td><td>Offer</td><td>赠品/优惠条目</td><td>权益清单</td><td>促决策</td></tr><tr><td>47-53s</td><td>CTA</td><td>链接入口</td><td>立即下单</td><td>收口</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>中段若没有足够视觉变化会拖慢节奏。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>单一差异化卖点重复3次强化记忆。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>同屏出现过多价格信息。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>45-60秒；1个核心差异点+2个补充卖点+3个权益点。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“差异化命名字幕常驻”是否提升记忆。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-2345507192542757">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>“拥有最酷手机”的表达更偏种草，适合上层漏斗。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">种草向</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/2345507192542757/page_ad_1.jpg" src="assets/2345507192542757/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 48s</span>
+                    <span>存活 7 天</span>
+                    <span>Hook 酷感拥有钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=2345507192542757" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/2345507192542757/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>“拥有最酷手机”的表达更偏种草，适合上层漏斗。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案导向推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>在同质化参数市场，情绪价值可拉开点击差异。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>以身份标签开场，先构建向往感。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>身份表达 -&gt; 产品展示 -&gt; 权益提示</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>情绪价值</li><li>从众心理</li><li>福利推动</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>酷感定位 + 权益补贴</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-48s</td><td>weak</td><td></td><td>情绪定位与权益信息结合</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-5s</td><td>Hook</td><td>酷感场景开场</td><td>身份文案</td><td>抓停</td></tr><tr><td>5-20s</td><td>Mood</td><td>人物与机身并置</td><td>情绪延展</td><td>建立向往</td></tr><tr><td>20-34s</td><td>Feature</td><td>核心配置镜头</td><td>参数点名</td><td>理性支撑</td></tr><tr><td>34-48s</td><td>Offer+CTA</td><td>权益/链接</td><td>导购</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>情绪表达到优惠转场需要自然过渡。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把“酷感”可视化，不只靠文案。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>空喊“最酷”无镜头支撑。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>40-50秒；先情绪镜头，再参数短打，最后权益。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“情绪镜头占比30% vs 50%”的完播差。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-2781028458913136">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>长视频Vlog把手机融入做饭全过程，强化“陪伴式产品价值”。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">扩展参考</span>
+                  <span class="badge alt">内容型种草</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/2781028458913136/page_ad_1.jpg" src="assets/2781028458913136/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 150s</span>
+                    <span>存活 5 天</span>
+                    <span>Hook 长剧情Vlog钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=2781028458913136" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/2781028458913136/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>长视频Vlog把手机融入做饭全过程，强化“陪伴式产品价值”。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案+长视频结构推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>长内容适合高意向用户深度了解，评论区互动潜力高。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>生活任务开场易代入，但开头必须快切避免冗长。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>生活任务 -&gt; 手机介入 -&gt; 功能价值 -&gt; 预售权益</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>生活化证明</li><li>KOL人格</li><li>长时信任建立</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>内容种草主导，权益信息后置</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-50s</td><td>weak</td><td></td><td>生活流程展示手机参与</td><td></td></tr><tr><td>50-150s</td><td>weak</td><td></td><td>强化使用体验并给出预售权益</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-8s</td><td>Hook</td><td>生活任务开题</td><td>Vlog口吻</td><td>代入</td></tr><tr><td>8-40s</td><td>Flow</td><td>任务过程与手机介入</td><td>过程讲解</td><td>自然植入</td></tr><tr><td>40-85s</td><td>Feature</td><td>拍摄/性能亮点</td><td>功能说明</td><td>价值证明</td></tr><tr><td>85-125s</td><td>Persona</td><td>KOL表达与场景延展</td><td>个人体验</td><td>建立信任</td></tr><tr><td>125-150s</td><td>Offer+CTA</td><td>权益+下单</td><td>预售导流</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>60秒后留存压力大，需设置多个节奏节点。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把手机功能嵌入真实任务流程。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>过度日常导致广告目标模糊。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>90-150秒KOL长视频，至少3次显性功能触发点和2次权益提醒。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试长版裁成45秒中版后的转化率。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1054962851030751">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>“After Work Vibes”语境把机型嵌入日常放松场景，提升亲和。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">都市年轻人</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1054962851030751/page_ad_1.jpg" src="assets/1054962851030751/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 57s</span>
+                    <span>存活 5 天</span>
+                    <span>Hook 下班场景钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1054962851030751" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1054962851030751/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>“After Work Vibes”语境把机型嵌入日常放松场景，提升亲和。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>场景文案推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>比硬参数内容更像内容流，降低跳过率。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>下班场景普适性高，较易建立情绪连接。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>场景代入 -&gt; 功能点亮 -&gt; 权益加码</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>场景共鸣</li><li>氛围感</li><li>促销收口</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>场景种草+预售礼包</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-57s</td><td>weak</td><td></td><td>以日常场景承载预售权益沟通</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-5s</td><td>Hook</td><td>下班氛围镜头</td><td>氛围句</td><td>抓停</td></tr><tr><td>5-20s</td><td>Mood</td><td>生活节奏展示</td><td>情绪延展</td><td>共鸣</td></tr><tr><td>20-38s</td><td>Feature</td><td>机身互动与功能</td><td>卖点点名</td><td>价值</td></tr><tr><td>38-57s</td><td>Offer+CTA</td><td>预售权益</td><td>下单引导</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>情绪段过长会影响转化段触达。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>将卖点与具体时间场景绑定（下班/周末等）。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>情绪镜头堆叠但缺少卖点落点。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>50-60秒；场景40%，功能30%，优惠30%。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“下班场景”对比“办公室场景”CTR。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-959716683268254">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>围绕“紧张时刻仍可掌控”的个人故事，构建产品陪伴感。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">扩展参考</span>
+                  <span class="badge alt">KOL叙事</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/959716683268254/page_ad_1.jpg" src="assets/959716683268254/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 104s</span>
+                    <span>存活 1 天</span>
+                    <span>Hook 成长故事钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=959716683268254" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/959716683268254/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://hk-paas.transsion.com/cmp-campaign-h5/coupon/L202603270002?utm_source=ig&amp;utm_medium=videoview&amp;utm_content=Infinix_23918_note60pro_ke_KOL+-KE_Video_KOL_Marya+Okoth_82_1080X1920_Odumba+David" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>围绕“紧张时刻仍可掌控”的个人故事，构建产品陪伴感。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案故事线推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>故事内容利于建立信任，特别适合品牌心智培养阶段。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>情绪压力场景开头更容易让受众停留。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>压力情景 -&gt; 产品介入 -&gt; 结果改善 -&gt; 购买</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>情绪缓解</li><li>自我投射</li><li>功能转结果</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>故事驱动 + 权益辅助</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-60s</td><td>weak</td><td></td><td>个人故事主导，产品作为问题解决者</td><td></td></tr><tr><td>60-104s</td><td>weak</td><td></td><td>转入购买权益与行动引导</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-6s</td><td>Hook</td><td>压力情景</td><td>紧张情绪描述</td><td>抓停</td></tr><tr><td>6-30s</td><td>Story</td><td>人物经历</td><td>个人叙述</td><td>建立代入</td></tr><tr><td>30-60s</td><td>Feature</td><td>功能介入场景</td><td>功能与结果连接</td><td>价值说明</td></tr><tr><td>60-90s</td><td>Outcome</td><td>状态改善</td><td>结果反馈</td><td>增强信任</td></tr><tr><td>90-104s</td><td>CTA</td><td>权益+链接</td><td>下单引导</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>若故事过慢，前20秒会损失冷流量。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>用“前后对比”表现产品带来的状态改变。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>故事与产品关联不明确。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>60-100秒KOL独白；至少2处产品功能触发镜头。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“故事版”与“直卖版”转化成本差异。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1258423073160085">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>“手机表达情绪”概念强化Active Matrix的社交符号属性。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">社媒传播</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1258423073160085/page_ad_1.jpg" src="assets/1258423073160085/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 63s</span>
+                    <span>存活 5 天</span>
+                    <span>Hook 情绪表达钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1258423073160085" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1258423073160085/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>“手机表达情绪”概念强化Active Matrix的社交符号属性。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案为主，弱转写</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>把硬件功能升级为社交语言，利于年轻人传播。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>“不用亮屏也能表达情绪”是强差异性表达。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>概念抛出 -&gt; 场景演绎 -&gt; 权益引导</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>差异概念</li><li>社交表达</li><li>预售礼包</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>概念种草 + 预售窗口</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-63s</td><td>weak</td><td></td><td>围绕情绪表达概念叠加预售权益</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-5s</td><td>Hook</td><td>概念问题句</td><td>情绪表达文案</td><td>抓停</td></tr><tr><td>5-25s</td><td>Concept</td><td>灯效/背部交互</td><td>功能解释</td><td>建立差异</td></tr><tr><td>25-45s</td><td>Scene</td><td>多场景应用</td><td>使用体验</td><td>扩大需求</td></tr><tr><td>45-63s</td><td>Offer+CTA</td><td>预售权益</td><td>行动指令</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>若视觉没把“情绪表达”拍清楚，概念会变空。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把功能转译成“社交行为”。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>纯文案表达缺少镜头示例。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>45-65秒，设置3个不同情绪场景对应灯效表现。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“情绪表达”概念在男女受众中的点击差异。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1631216128205369">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>音乐节奏和灯效绑定，构建“看得见的节奏感”体验。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">兴趣受众</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1631216128205369/page_ad_1.jpg" src="assets/1631216128205369/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 46s</span>
+                    <span>存活 7 天</span>
+                    <span>Hook 音乐节奏钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1631216128205369" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1631216128205369/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>音乐节奏和灯效绑定，构建“看得见的节奏感”体验。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>节奏型内容推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>对音乐与潮流兴趣圈层有天然吸引。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>“当beat drop时会亮”具有强感官记忆点。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>节奏冲击 -&gt; 灯效响应 -&gt; 权益转化</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>听觉-视觉联动</li><li>新奇感</li><li>福利收口</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>场景功能 + 优惠券/赠品</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-46s</td><td>weak</td><td></td><td>以节奏触发场景为主，末端转优惠</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-4s</td><td>Hook</td><td>节奏触发镜头</td><td>beat drop</td><td>抓停</td></tr><tr><td>4-18s</td><td>Demo</td><td>灯效联动</td><td>功能说明</td><td>建立差异</td></tr><tr><td>18-33s</td><td>Lifestyle</td><td>潮流场景</td><td>氛围延展</td><td>增强代入</td></tr><tr><td>33-46s</td><td>Offer+CTA</td><td>权益与链接</td><td>下单</td><td>收口</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>若没有明确结果镜头，功能理解会偏弱。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>用“触发条件”呈现功能（如音乐触发）。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>只炫画面不解释触发逻辑。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>35-50秒；节奏点位至少3次与功能触发同步。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试不同音乐风格对完播影响。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-1608958666889198">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>“你的手机代表你”切入个人表达，降低参数审美疲劳。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">种草向</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/1608958666889198/page_ad_1.jpg" src="assets/1608958666889198/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 61s</span>
+                    <span>存活 1 天</span>
+                    <span>Hook 人格标签钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=1608958666889198" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/1608958666889198/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://hk-paas.transsion.com/cmp-campaign-h5/coupon/L202603270002?utm_source=ig&amp;utm_medium=videoview&amp;utm_content=Infinix_23907_note60pro_ke_KOL+-KE_Video_KOL_Bernice_61_1080X1920" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>“你的手机代表你”切入个人表达，降低参数审美疲劳。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案人格表达推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>把设备从工具升级为“自我表达道具”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>人格命题开场能触发自我对照，停留率通常较高。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>身份命题 -&gt; 产品人格化 -&gt; 权益收口</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>自我投射</li><li>风格表达</li><li>优惠推动</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>身份种草 + 购买福利</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-61s</td><td>weak</td><td></td><td>身份表达与福利信息并行</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-6s</td><td>Hook</td><td>身份命题字幕</td><td>反问句</td><td>抓停</td></tr><tr><td>6-24s</td><td>Persona</td><td>人物与机身风格镜头</td><td>人设表达</td><td>共鸣</td></tr><tr><td>24-43s</td><td>Feature</td><td>关键功能穿插</td><td>功能说明</td><td>理性支撑</td></tr><tr><td>43-61s</td><td>Offer+CTA</td><td>权益+入口</td><td>导购</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>中段需持续给到新视觉点，否则信息稀释。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>从“我是谁”而非“手机是什么”讲起。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>只做人设不补核心卖点。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>50-65秒人设脚本：身份命题、风格镜头、功能补证、权益CTA。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“身份命题文案”对女性受众CTR提升幅度。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-2308026266387545">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>Infinix Mobile</h3>
+                  <p>以“Solar Orange”配色作为记忆点，快速拉高新品识别。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">扩展参考</span>
+                  <span class="badge alt">短促销</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/2308026266387545/page_ad_1.jpg" src="assets/2308026266387545/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 27s</span>
+                    <span>存活 5 天</span>
+                    <span>Hook 颜色审美钩子</span>
+                    <span>CTA Order now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=2308026266387545" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/2308026266387545/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.kilimall.co.ke/listing/1001838587?externalLastTrafficSourceType=PaidTraffic&amp;externalLastTrafficSourceChannel=Transsion&amp;externalLastTrafficValue=app260325FB" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>以“Solar Orange”配色作为记忆点，快速拉高新品识别。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案短促销推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>在同质化机海中，颜色是最低理解成本的差异点。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>颜色词开场简短直接，适合短视频流。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>配色钩子 -&gt; 预售权益 -&gt; CTA</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>审美偏好</li><li>限时福利</li><li>短路径转化</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>配色卖点 + 预售6重礼</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-27s</td><td>weak</td><td></td><td>配色差异点承接预售福利</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>Hook</td><td>配色近景</td><td>配色口号</td><td>抓停</td></tr><tr><td>3-12s</td><td>Beauty</td><td>机身美感镜头</td><td>风格描述</td><td>建立偏好</td></tr><tr><td>12-22s</td><td>Offer</td><td>权益清单</td><td>预售信息</td><td>促决策</td></tr><tr><td>22-27s</td><td>CTA</td><td>链接</td><td>下单</td><td>收口</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>若只谈配色，易被视作轻量信息，需补1-2个硬卖点。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>颜色钩子+权益清单的组合。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>配色展示镜头过少。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>20-30秒；前3秒配色钩子，后段权益清单。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试不同配色首帧对CTR影响。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-971171498916400">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>itel</h3>
+                  <p>砖头跌落+泼溅测试是典型“低价机信任建立”打法。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">优先参考</span>
+                  <span class="badge alt">务实购买者</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/971171498916400/page_ad_1.jpg" src="assets/971171498916400/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 31s</span>
+                    <span>存活 3 天</span>
+                    <span>Hook 耐用实测钩子</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=971171498916400" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/971171498916400/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.jumia.com.ng/itel-city-200-7.45mm-12844gb-unibody-metallic-deco-6.78-120hz-ip65-5200mah-android-purple-419283461.html" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>砖头跌落+泼溅测试是典型“低价机信任建立”打法。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>视觉实验主导</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>对入门机用户，耐用性往往比参数更关键。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>高冲突实验镜头让用户快速判断“耐不耐造”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>暴力测试 -&gt; 结果展示 -&gt; 购买入口</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>抗风险证明</li><li>真实感</li><li>价值感放大</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>耐用证明 + 电商下单</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <p>No spoken audio</p>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-4s</td><td>Hook</td><td>跌落实验开场</td><td>冲击音效</td><td>抓停</td></tr><tr><td>4-14s</td><td>Test</td><td>多次耐用测试</td><td>测试说明</td><td>建立可信度</td></tr><tr><td>14-24s</td><td>Result</td><td>设备可用状态</td><td>结果确认</td><td>消除顾虑</td></tr><tr><td>24-31s</td><td>CTA</td><td>商品页入口</td><td>购买引导</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>测试画面若重复单一角度，后段留存衰减。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>暴力测试镜头的“一镜到底”真实感。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>只讲“耐用”不展示结果。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>25-35秒；2个耐用实验+1个生活场景复证+CTA。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“砖头跌落”vs“通勤摔落”哪个更打动目标人群。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+            <section class="detail-workspace" id="sample-948309080908817">
+              <div class="workspace-head">
+                <div>
+                  <div class="workspace-kicker">选中视频</div>
+                  <h3>itel</h3>
+                  <p>通过“一个手机适配所有穿搭场景”强化高颜值+低负担心智。</p>
+                </div>
+                <div class="workspace-badges">
+                  <span class="badge">重点参考</span>
+                  <span class="badge alt">电商转化</span>
+                </div>
+              </div>
+
+              <div class="workspace-grid">
+                <div class="media-panel">
+                  <div class="video-shell"><video controls preload="metadata" poster="assets/948309080908817/page_ad_1.jpg" src="assets/948309080908817/page_ad_2.mp4"></video></div>
+                  <div class="media-meta">
+                    <span>时长 26s</span>
+                    <span>存活 3 天</span>
+                    <span>Hook 多场景审美钩子</span>
+                    <span>CTA Shop now</span>
+                  </div>
+                  <div class="actions">
+                    <a href="https://www.facebook.com/ads/library?id=948309080908817" target="_blank" rel="noopener">广告库</a>
+                    <a href="assets/948309080908817/page_ad_2.mp4" target="_blank" rel="noopener">视频源</a>
+                    <a href="https://www.jumia.com.ng/itel-city-200-7.45mm-12844gb-unibody-metallic-deco-6.78-120hz-ip65-5200mah-android-purple-419283461.html" target="_blank" rel="noopener">落地页</a>
+                  </div>
+                </div>
+
+                <div class="detail-panel">
+                  <div class="tab-bar">
+                    <button class="tab is-active" type="button" data-tab="why">为什么它能打</button>
+                    <button class="tab" type="button" data-tab="how">具体怎么拍的</button>
+                    <button class="tab" type="button" data-tab="remake">我们怎么复刻</button>
+                  </div>
+                  <div class="tab-shell">
+                    
+          <section class="tab-panel is-active" data-tab-panel="why">
+            <div class="spotlight">
+              <span class="spotlight-label">这条为什么值得看</span>
+              <p>通过“一个手机适配所有穿搭场景”强化高颜值+低负担心智。</p>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>Transcript Source</h4>
+                <p>文案与场景剪辑推断</p>
+              </div>
+              <div class="detail-card">
+                <h4>Teardown Mode</h4>
+                <p>weak-transcript-visual-primary</p>
+              </div>
+              <div class="detail-card">
+                <h4>为什么它能打</h4>
+                <p>在电商环境里，外观感受会显著影响首轮点击。</p>
+              </div>
+              <div class="detail-card">
+                <h4>Hook 判断</h4>
+                <p>多场景快切在短时长内快速证明“百搭”。</p>
+              </div>
+              <div class="detail-card">
+                <h4>结构判断</h4>
+                <p>场景切换 -&gt; 外观强调 -&gt; 购买引导</p>
+              </div>
+              <div class="detail-card">
+                <h4>说服机制</h4>
+                <ul class="mini-list"><li>生活方式投射</li><li>低价不廉价感</li><li>轻决策</li></ul>
+              </div>
+              <div class="detail-card">
+                <h4>Offer 结构</h4>
+                <p>风格展示 + 立即购买</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="how">
+            
+            <div class="detail-card detail-wide">
+              <h4>口播事实时间轴</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>转写可信度</th><th>原文</th><th>口播事实摘要</th><th>证据说明</th></tr></thead><tbody><tr><td>0-26s</td><td>weak</td><td></td><td>主打多场景适配与轻促销下单</td><td></td></tr></tbody></table></div>
+            </div>
+            
+            <div class="detail-card detail-wide">
+              <h4>时间轴拉片</h4>
+              <div class="table-wrap"><table><thead><tr><th>时间</th><th>功能段</th><th>内容</th><th>英文脚本（音轨优先）</th><th>为什么重要</th></tr></thead><tbody><tr><td>0-3s</td><td>Hook</td><td>第一场景快切</td><td>风格句</td><td>抓停</td></tr><tr><td>3-12s</td><td>Scene</td><td>多场景穿搭切换</td><td>节奏音乐</td><td>建立百搭感</td></tr><tr><td>12-20s</td><td>Product</td><td>机身细节</td><td>简短卖点</td><td>强化偏好</td></tr><tr><td>20-26s</td><td>CTA</td><td>电商入口</td><td>购买引导</td><td>转化</td></tr></tbody></table></div>
+            </div>
+            <div class="detail-grid">
+              <div class="detail-card">
+                <h4>视觉工程</h4>
+                <p></p>
+              </div>
+              <div class="detail-card">
+                <h4>留存假设</h4>
+                <p>缺少硬卖点时，转化效率依赖价格呈现。</p>
+              </div>
+            </div>
+          </section>
+        
+                    
+          <section class="tab-panel" data-tab-panel="remake">
+            <div class="action-grid">
+              <div class="action-card steal">
+                <span class="action-label">值得借</span>
+                <p>把“百搭”做成5个场景快切。</p>
+              </div>
+              <div class="action-card avoid">
+                <span class="action-label">不要照抄</span>
+                <p>场景重复导致审美疲劳。</p>
+              </div>
+              <div class="action-card recipe">
+                <span class="action-label">给兼职视频的需求单</span>
+                <p>20-30秒；5个场景快切+1个特写+CTA。</p>
+              </div>
+              <div class="action-card test">
+                <span class="action-label">下一步测试</span>
+                <p>测试“场景数3个 vs 5个”对完播影响。</p>
+              </div>
+            </div>
+          </section>
+        
+                  </div>
+                </div>
+              </div>
+            </section>
+            
+      </section>
+    </div>
+  </main>
+
+  <script>
+    const cards = Array.from(document.querySelectorAll('.video-card'));
+    const panels = Array.from(document.querySelectorAll('.detail-workspace'));
+    const filterChips = Array.from(document.querySelectorAll('.filter-chip'));
+
+    function activatePanel(targetId) {
+      cards.forEach(card => card.classList.toggle('is-active', card.dataset.target === targetId));
+      panels.forEach(panel => panel.classList.toggle('is-active', panel.id === targetId));
+    }
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => activatePanel(card.dataset.target));
+    });
+
+    panels.forEach(panel => {
+      const tabs = Array.from(panel.querySelectorAll('.tab'));
+      const tabPanels = Array.from(panel.querySelectorAll('.tab-panel'));
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(x => x.classList.toggle('is-active', x === tab));
+          tabPanels.forEach(tp => tp.classList.toggle('is-active', tp.dataset.tabPanel === tab.dataset.tab));
+        });
+      });
+    });
+
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => c.classList.toggle('is-active', c === chip));
+        const value = chip.dataset.filter;
+        cards.forEach(card => {
+          const visible = value === 'all' || card.dataset.priority === value || card.dataset.fit === value;
+          card.style.display = visible ? 'grid' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
